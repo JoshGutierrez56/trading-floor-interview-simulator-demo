@@ -1,0 +1,60 @@
+{
+  "repository": "JoshGutierrez56/trading-floor-interview-simulator",
+  "authorized_base_commit": "3789dad7598347a53c6b9592b6fcc2c9be2cfded",
+  "source_commit": "eeab2759252663a2ecb26bd34a2ad95f095a4372",
+  "build_timestamp_utc": "2026-07-31T02:16:28.806Z",
+  "node_version": "v24.16.0",
+  "npm_version": "11.13.0",
+  "package_lock_sha256": "3aa7a1e1c6a0baea687e0c5c29a079612b9a1bda7b04587e3200df997df24b0d",
+  "approved_deployment_repository": "JoshGutierrez56/trading-floor-interview-simulator-demo",
+  "approved_pages_base_path": "/trading-floor-interview-simulator-demo/",
+  "files": [
+    {
+      "path": ".nojekyll",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "404.html",
+      "size_bytes": 892,
+      "sha256": "7fde830658fb4fd14328a1f2cdf1555ff325f65dc87af48b052674e499e1e897"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 407,
+      "sha256": "95446a999d396fcce6bc277879af5cc6ed0a259c21f27a2d7ba1da7cac5650a6"
+    },
+    {
+      "path": "assets/index-D9rtj6g_.js",
+      "size_bytes": 273172,
+      "sha256": "f407f63221735db662ef04b3317caf40e2523a6de4755385d8ae5035e11b9014"
+    },
+    {
+      "path": "assets/index-D_ALYkze.css",
+      "size_bytes": 18480,
+      "sha256": "fb73df90a0b6cd608680362d344ccc31cda82b2f030d33a85b38dede97ce520a"
+    },
+    {
+      "path": "favicon.svg",
+      "size_bytes": 9522,
+      "sha256": "61bc9a161de58248288e6905425d7180f0624c2865007b97d763fdac12043a66"
+    },
+    {
+      "path": "icons.svg",
+      "size_bytes": 5031,
+      "sha256": "b45fa506195cfcdef406ba9f0c77b36ddc1a7c224040926ec70abc2fdea7b93a"
+    },
+    {
+      "path": "index.html",
+      "size_bytes": 892,
+      "sha256": "7fde830658fb4fd14328a1f2cdf1555ff325f65dc87af48b052674e499e1e897"
+    }
+  ],
+  "file_count": 8,
+  "total_build_size_bytes": 308396,
+  "source_map_count": 0,
+  "secret_scan_hits": 0,
+  "network_endpoint_inventory": [],
+  "findings": [],
+  "status": "PASS"
+}
